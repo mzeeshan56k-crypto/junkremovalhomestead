@@ -135,29 +135,48 @@ APPL = dict(
 
 DUMP = dict(
  slug="dumpster-rental", name="Dumpster Rental", schema_name="Dumpster Rental in Homestead, FL", min=295,
- title="Dumpster Rental in Homestead, FL | Roll-Off Dumpsters",
- desc="Dumpster rental in Homestead, FL 33030. 10-, 15- and 20-yard roll-off dumpsters for cleanouts, roofing and remodels, with 7 days included. Call 877-745-9845.",
+ title="Dumpster Rental in Homestead, FL | Affordable Roll-Offs",
+ desc="Dumpster rental in Homestead, FL 33030. Residential and construction roll-off dumpsters from $295, same-day delivery often available. Call 877-745-9845.",
  h1="Roll-Off <em>Dumpster Rental</em> in Homestead, FL",
  lead="Load at your own pace with a driveway-friendly roll-off dumpster. Flat-rate pricing includes delivery, pickup, disposal and a full week on site for Homestead homeowners and contractors.",
- points=["10-, 15- and 20-yard sizes", "7-day standard rental", "Driveway-safe placement", "Next-day delivery"],
+ points=["10-, 15- and 20-yard sizes", "7-day standard rental", "Driveway-safe placement", "Same-day or next-day delivery"],
  hero_img="roll-off-dumpster-rental-homestead", hero_alt="Roll-off dumpsters available for rent in Homestead, FL",
  eyebrow="Homestead, FL Dumpster Rental",
- intro_h2="Affordable Dumpster Rental for Homestead Contractors and Homeowners",
+ intro_h2="Affordable Dumpster Rental From a Local Homestead Company",
  intro_html="<p>When a project runs several days or produces a lot of debris, a dumpster is usually the most cost-effective option. Our trailer-mounted roll-off dumpsters are smaller and lighter than typical commercial units. They fit in residential driveways, slide under carports and cause less wear on pavers.</p>"
-  "<p>We deliver throughout Homestead, Florida City, the Redland and Leisure City, from new builds in Keys Gate to farm properties along Krome Avenue. Every rental comes with a clear weight allowance, a flat price and a scheduled pickup, so there are no surprises when the job wraps up.</p>",
+  "<p>We are a local dumpster company, so the same team that takes your call also delivers and picks up the container. We deliver throughout Homestead, Florida City, the Redland and Leisure City, from new builds in Keys Gate to farm properties along Krome Avenue. Every rental comes with a clear weight allowance, a flat price and a scheduled pickup, so there are no surprises when the job wraps up.</p>",
  intro_img="dumpster-delivery-driveway-homestead", intro_alt="Dumpster delivered under a carport in a Homestead driveway",
  badge="<b>7 days</b>included with every standard rental",
  body_html="<h2>Which Dumpster Size Do I Need?</h2>"
   "<p>Choosing the right size saves money. A cubic yard is about the size of a washing machine. Here is a quick guide:</p>"
   + checks(["10 yard: bathroom remodel or small garage cleanout", "10 yard: about 4 pickup truck loads", "15 yard: kitchen remodel or 1,500 sq ft flooring",
             "15 yard: about 6 pickup truck loads", "20 yard: whole-house cleanout or roof tear-off", "20 yard: about 8 pickup truck loads"])
-  + "<h2>Roofing Dumpster Rental in Homestead</h2>"
+  + "<h2>Residential Dumpster Rental for Homeowners</h2>"
+  "<p>Most of our rentals go to homeowners. People rent a dumpster for garage and attic cleanouts, moving out, a bathroom or kitchen remodel, new flooring or a long weekend of clearing out a rental home. A 10- or 15-yard dumpster fits in a standard driveway, and we place it on boards to protect concrete and pavers.</p>"
+  "<p>If your community has an HOA, ask how long a container can stay in the driveway. Many associations allow a short rental, and our 7-day standard rental gives you time to finish without rushing. You can also call for pickup as soon as you are done.</p>"
+  "<h2><a href=\"/service/construction-debris-removal\">Construction Dumpster Rental for Contractors</a></h2>"
+  "<p>Remodelers, roofers and builders across South Dade rent our construction dumpsters for tear-outs, new construction cleanups and job site waste. Drywall, lumber, tile, cabinets, flooring and packaging all go in the same container. On busy sites we can swap a full dumpster for an empty one, so your crew keeps working.</p>"
+  "<h3>Roofing Dumpsters</h3>"
   "<p>Roofing shingles are heavy. One square of asphalt shingles, which covers 100 square feet, weighs roughly 200 to 350 pounds. A typical 2,000-square-foot Homestead roof can produce 3 to 4 tons of debris, so we match roofers with the right container and weight allowance. Tile and concrete roofs, common in South Florida, are heavier still and priced by the ton.</p>"
+  "<h3>Concrete, Dirt and Heavy Debris</h3>"
+  "<p>Concrete, block, dirt and clean fill are too heavy for a standard load. They need a smaller container filled only partway, and they are priced separately. Tell us what the debris is when you call, and we will quote the right setup.</p>"
+  "<h2><a href=\"/service/yard-waste-removal\">Yard Waste Dumpster Rental</a></h2>"
+  "<p>A dumpster works well for big yard projects that take more than one day. Palm fronds, tree limbs, hedge trimmings, brush, sod and old landscaping can all go in. Homeowners rent one for a backyard makeover, and landscapers use one for multi-day clearing jobs on large Redland lots.</p>"
+  "<p>Keep yard waste separate from household junk when you can. Clean vegetation often costs less to dispose of. If you would rather not do the loading, our crew can cut, load and haul the yard waste for you instead.</p>"
+  "<h2>Same-Day Dumpster Rental in Homestead</h2>"
+  "<p>Next-day delivery is our standard. Same-day delivery is often possible when you call before 10 AM and a container is available. Same-day requests are common after storms, when a roofer starts a tear-off early or when a move-out date suddenly moves up.</p>"
+  "<p>To speed things up, have three details ready when you call: what you are throwing away, where the dumpster should go and how many days you need it. We confirm the size, the price and the delivery window on the same call.</p>"
+  "<h2>How to Get a Cheap Dumpster Rental</h2>"
+  "<p>Our most affordable option is a 10-yard dumpster, which starts at $295 with delivery, pickup, disposal and 7 days included. You can keep the total cost low with a few simple steps:</p>"
+  + checks(["Pick the smallest size that fits the job", "Stay under the weight allowance for your size",
+            "Keep tires, paint and chemicals out of the container", "Place it in your driveway, where no permit is needed",
+            "Call for pickup as soon as you finish", "Keep clean yard waste and concrete out of mixed loads"])
+  + "<p>The price you are quoted covers delivery, pickup, disposal up to the weight allowance and 7 days on site. Extra costs only apply for extra days or extra weight, and we explain both before delivery.</p>"
   "<h2>What You Can and Cannot Put in the Dumpster</h2>"
   "<p>Household junk, furniture, drywall, lumber, flooring, cabinets, shingles and yard waste are all fine. Not allowed: paint, oil, chemicals, batteries, tires, propane tanks, asbestos and hazardous waste. Appliances with refrigerant should be booked separately through our appliance removal service.</p>"
   "<h2>Dumpster vs Full-Service Junk Removal</h2>"
   "<p>If you have a few days and people to help load, a dumpster usually wins on cost. If you would rather not lift anything, or the job takes a single afternoon, full-service junk removal is often cheaper. Labor is included, and nothing sits in your driveway.</p>",
- steps_h2="How Dumpster Rental Works in Homestead",
+ steps_h2="How to Rent a Dumpster in Homestead",
  steps_p="Simple scheduling from delivery to pickup.",
  steps=[("Choose a Size", "Tell us about your project, and we will recommend a 10-, 15- or 20-yard dumpster.", "list"),
         ("We Deliver", "We set it on boards in your driveway or job site, usually the next day.", "truck"),
@@ -188,7 +207,9 @@ DUMP = dict(
   ("How long can I keep the dumpster?", "Standard rentals include 7 days. Extra days usually cost $15 to $25 each, and you can call for early pickup any time the dumpster is full."),
   ("Will the dumpster damage my driveway?", "We place boards under every dumpster to spread the weight and protect concrete and pavers. Our trailer-mounted units are also lighter than traditional roll-off trucks."),
   ("What size dumpster do I need for a roof?", "Most asphalt shingle roofs on Homestead homes need a 15- or 20-yard dumpster. A 2,000-square-foot roof can produce 3 to 4 tons of debris, so weight matters more than volume."),
-  ("How fast can you deliver a dumpster?", "Next-day delivery is standard in Homestead, and same-day delivery is often possible when you call before 10 AM."),
+  ("Can I get same-day dumpster rental in Homestead?", "Often, yes. Next-day delivery is standard, and same-day delivery is usually possible when you call before 10 AM and a container is available."),
+  ("What is the cheapest dumpster I can rent?", "Our 10-yard dumpster is the most affordable option, at $295 to $375 with delivery, pickup, disposal and 7 days included. It fits a bathroom remodel or a small garage cleanout."),
+  ("Do you rent dumpsters for residential projects?", "Yes. Most of our rentals are for homeowners doing cleanouts, moves, remodels and yard projects. A 10- or 15-yard dumpster fits in a standard driveway."),
   ("What is not allowed in a dumpster?", "Paint, oil, chemicals, tires, batteries, propane tanks, asbestos and other hazardous waste are not allowed. Refrigerant appliances need separate handling."),
   ("What happens if I go over the weight limit?", "Overweight tonnage is billed at the landfill rate, typically $65 to $85 per ton. We help you estimate weight before delivery to avoid surprises."),
   ("Can I put yard waste in the dumpster?", "Yes. Branches, palm fronds and brush are allowed. For large yard jobs, a dedicated yard waste load can be cheaper because clean vegetation often costs less to dispose of."),
